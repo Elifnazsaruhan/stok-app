@@ -5,7 +5,7 @@ services:
     plan: free
     region: frankfurt
     healthCheckPath: /api/health
-    autoDeployTrigger: checkPass
+    autoDeployTrigger: checksPass
     envVars:
       - key: APP_PORT
         value: "4000"
